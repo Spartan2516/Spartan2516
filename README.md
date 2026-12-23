@@ -1,46 +1,38 @@
 # Yash Patel
 
-**AI & Software Engineering | Computer Science @ Florida International University**
+I build tools that help developers find and understand code in unfamiliar repositories. I am studying for a B.S. in Computer Science at Florida International University in Miami, where I work as a course assistant for Fundamentals of Software Testing.
 
-I'm a computer science student based in Miami, Florida, building software at the intersection of artificial intelligence, backend engineering and full-stack development. I'm interested in retrieval-augmented generation, developer tools, intelligent applications and reliable software systems.
+**Open to Summer 2027 internships in software engineering, AI and machine learning.**
 
-**Open to Summer 2027 internships in AI Engineering, Machine Learning and Software Engineering.**
+[Portfolio](https://www.yashpatel.me/) · [LinkedIn](https://linkedin.com/in/yashpatel2006) · [All repositories](https://github.com/Spartan2516?tab=repositories)
 
-[Portfolio](https://www.yashpatel.me/) · [LinkedIn](https://linkedin.com/in/yashpatel2006)
+## Developer tools
 
-## Featured projects
+### [SrcFold](https://github.com/Spartan2516/SrcFold)
 
-| Project | What I'm building | Technologies |
+Which files should a coding assistant read to fix a bug? I built a Python CLI that ranks files with BM25 and follows their imports. It explains each selection and exports the code as Markdown or JSON within a token budget. Everything runs locally.
+
+In a [benchmark of 40 commits across eight repositories](https://github.com/Spartan2516/SrcFold/blob/main/benchmarks/HELDOUT.md), SrcFold found **59%** of changed files in its top five results on average, compared with **44.7%** for keyword counting.
+
+[Watch the demo](https://github.com/Spartan2516/SrcFold/blob/main/docs/demo.gif) · [How ranking works](https://github.com/Spartan2516/SrcFold/blob/main/docs/how-it-works.md) · [Linux, macOS and Windows tests](https://github.com/Spartan2516/SrcFold/actions/workflows/ci.yml)
+
+### [QuarryCode](https://github.com/Spartan2516/quarrycode)
+
+Ask a question about a GitHub repository and follow the answer back to the exact files and lines. QuarryCode uses Tree-sitter to split source code, pgvector to retrieve relevant passages and FastAPI to stream answers to a Next.js interface.
+
+[Code indexing](https://github.com/Spartan2516/quarrycode/tree/main/backend/app/services/ingestion) · [Retrieval code](https://github.com/Spartan2516/quarrycode/blob/main/backend/app/services/retrieval.py)
+
+## Other projects
+
+| Project | What I built | Stack |
 | --- | --- | --- |
-| [QuarryCode](https://github.com/Spartan2516/quarrycode) | Repository-aware AI assistant with source-code indexing, vector retrieval and cited streaming responses. | Python, FastAPI, Next.js, TypeScript, PostgreSQL, pgvector |
-| [Zuuke](https://zuuke.shop) | Co-founded an AI-powered custom PC recommendation platform with compatibility checks and personalized builds. | TypeScript, Next.js, Supabase, Claude |
-| [Girgres](https://github.com/Spartan2516/girgres-website) | Business website with reusable product catalog components and a server-side customer inquiry workflow. | Next.js, React, TypeScript, Resend |
-| [AI Resume Analyzer](https://github.com/Spartan2516/ai-resume-analyzer) | Python NLP baseline for comparing text using cosine similarity, with a CLI and automated unit tests. | Python, scikit-learn, GitHub Actions |
+| [Zuuke](https://zuuke.shop) | I co-founded Zuuke to help people choose compatible PC parts for their budget and use case. | TypeScript, Next.js, Supabase, Claude |
+| [Girgres](https://github.com/Spartan2516/girgres-website) | A product catalog with regional collections and a contact form that routes inquiries to the business. | Next.js, TypeScript, Resend |
+| [AI Resume Analyzer](https://github.com/Spartan2516/ai-resume-analyzer) | A Python CLI that compares resumes with job descriptions using word counts and cosine similarity. | Python, scikit-learn |
 
 ## Technical skills
 
-| Area | Tools and technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, Java, SQL |
-| AI & data | RAG, vector search, embeddings, LLM APIs, scikit-learn |
-| Backend | FastAPI, REST APIs, SQLAlchemy, PostgreSQL, Supabase |
-| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
-| Engineering | Git, GitHub Actions, software testing, Vercel |
-
-## Experience & education
-
-- **Co-founder, Zuuke** — AI product development, backend integration and full-stack engineering.
-- **Student Course Assistant, Florida International University** — supporting Fundamentals of Software Testing through grading and student assistance.
-- **B.S. in Computer Science, Florida International University**.
-
-## What I'm focused on
-
-- Building AI systems with grounded retrieval and transparent source citations.
-- Designing maintainable APIs, data pipelines and full-stack applications.
-- Improving software reliability through automated testing and thoughtful engineering.
-
-## Connect
-
-I'm interested in internship opportunities, technical collaboration and conversations about AI and software engineering.
-
-[Personal website](https://www.yashpatel.me/) · [LinkedIn](https://linkedin.com/in/yashpatel2006) · [GitHub repositories](https://github.com/Spartan2516?tab=repositories)
+- **Languages** · Python, TypeScript, JavaScript, Java, SQL
+- **AI and search** · Retrieval-augmented generation (RAG), embeddings, vector search, BM25
+- **Web and data** · FastAPI, REST APIs, PostgreSQL, SQLAlchemy, Supabase, React, Next.js, Tailwind CSS
+- **Testing and delivery** · pytest, Git, GitHub Actions, Vercel
