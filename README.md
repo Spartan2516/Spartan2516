@@ -8,6 +8,14 @@ I build tools that help developers find and understand code in unfamiliar reposi
 
 ## Developer tools
 
+### [OrderRift](https://github.com/Spartan2516/OrderRift)
+
+Can an AI agent's tool calls give a different result just because they ran in a different order? I built a deterministic testing tool that runs a simulated workflow in every valid order, compares state, return values and external effects, and reduces any disagreement to two schedules that differ by one swap. It then suggests a missing dependency and verifies it by exploring again.
+
+In its [largest bundled example](https://github.com/Spartan2516/OrderRift/blob/main/benchmarks/RESULTS.md), 184,800 of 277,200 valid orders disagreed with the baseline. After one added dependency, all 92,400 remaining orders agreed.
+
+[Watch the demo](https://github.com/Spartan2516/OrderRift/blob/main/docs/images/demo.gif) · [How it works](https://github.com/Spartan2516/OrderRift/blob/main/docs/architecture.md) · [Linux, macOS and Windows tests](https://github.com/Spartan2516/OrderRift/actions/workflows/ci.yml)
+
 ### [SrcFold](https://github.com/Spartan2516/SrcFold)
 
 Which files should a coding assistant read to fix a bug? I built a Python CLI that ranks files with BM25 and follows their imports. It explains each selection and exports the code as Markdown or JSON within a token budget. Everything runs locally.
