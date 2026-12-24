@@ -30,6 +30,16 @@ Ask a question about a GitHub repository and follow the answer back to the exact
 
 [Code indexing](https://github.com/Spartan2516/quarrycode/tree/main/backend/app/services/ingestion) · [Retrieval code](https://github.com/Spartan2516/quarrycode/blob/main/backend/app/services/retrieval.py)
 
+## Data and machine learning
+
+### [Temvian](https://github.com/Spartan2516/Temvian)
+
+Does a model score well only because its training data saw the future? I built a Python and DuckDB auditor that rebuilds what was known at each prediction time, traces leaked feature values to the source rows behind them and exports a corrected dataset.
+
+In a [demo with 12,000 synthetic shipments](https://github.com/Spartan2516/Temvian#what-it-costs-a-model), a leaky model scored **0.92** ROC AUC offline but **0.67** when given only what was known at the time. A model trained on corrected features scored **0.71**.
+
+[Explore the live report](https://spartan2516.github.io/Temvian/demo/) · [How it decides](https://github.com/Spartan2516/Temvian/blob/main/docs/semantics.md) · [Linux, macOS and Windows tests](https://github.com/Spartan2516/Temvian/actions/workflows/ci.yml)
+
 ## Backend systems
 
 ### [SeatLatch](https://github.com/Spartan2516/SeatLatch)
