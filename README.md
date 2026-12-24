@@ -30,6 +30,7 @@ Temvian finds training data that gives a model a peek into the future. In a demo
 
 ## More projects
 
+- **[Heliovyn](https://github.com/Spartan2516/heliovyn)** shows where direct sunlight falls in a room through the day and year, then finds the best place for a desk or plant. Its sun positions stay within 0.01° of a reference algorithm at 1,200 test points. [Try it with an example room](https://spartan2516.github.io/heliovyn/).
 - **[SrcFold](https://github.com/Spartan2516/SrcFold)** ranks files for coding assistants using BM25 and imports. Across [40 commits in eight repositories](https://github.com/Spartan2516/SrcFold/blob/main/benchmarks/HELDOUT.md), its top five results covered 59% of changed files on average, up from 44.7% for keyword counting.
 - **[Tivorla](https://github.com/Spartan2516/tivorla)** turns a photo of a remote or appliance into an offline guide that highlights one button at a time. [Try an example](https://spartan2516.github.io/tivorla/).
 - **[QuarryCode](https://github.com/Spartan2516/quarrycode)** answers questions about GitHub repositories with citations to specific lines of code. [See how retrieval works](https://github.com/Spartan2516/quarrycode/blob/main/backend/app/services/retrieval.py).
