@@ -22,6 +22,16 @@ Ask a question about a GitHub repository and follow the answer back to the exact
 
 [Code indexing](https://github.com/Spartan2516/quarrycode/tree/main/backend/app/services/ingestion) · [Retrieval code](https://github.com/Spartan2516/quarrycode/blob/main/backend/app/services/retrieval.py)
 
+## Backend systems
+
+### [SeatLatch](https://github.com/Spartan2516/SeatLatch)
+
+What happens when 100 students try to register for the last seat in a course? I built a Java and Spring Boot API that uses PostgreSQL transactions, row locks and idempotency keys to give the seat to exactly one of them, even across two application instances.
+
+In a [benchmark of 30 rounds](https://github.com/Spartan2516/SeatLatch#results), a version without locking double-booked the seat in **29** rounds. SeatLatch did so in **0**.
+
+[How it works](https://github.com/Spartan2516/SeatLatch/blob/main/docs/DESIGN.md) · [Benchmark report](https://github.com/Spartan2516/SeatLatch/blob/main/docs/images/report.png) · [Linux, Windows and Docker tests](https://github.com/Spartan2516/SeatLatch/actions/workflows/ci.yml)
+
 ## Other projects
 
 | Project | What I built | Stack |
