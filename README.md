@@ -1,14 +1,14 @@
 # Yash Patel
 
-**Seeking a Summer 2027 internship in software engineering or AI.**
+[Portfolio](https://www.yashpatel.me/) · [LinkedIn](https://linkedin.com/in/yashpatel2006) · [Resume (PDF)](https://www.yashpatel.me/uploads/Yash_Patel_Resume.pdf)
 
-[Resume (PDF)](https://www.yashpatel.me/uploads/Yash_Patel_Resume.pdf) · [Portfolio](https://www.yashpatel.me/) · [LinkedIn](https://linkedin.com/in/yashpatel2006)
+## Selected projects
 
-I study computer science at Florida International University in Miami. As a course assistant, I hold office hours and grade assignments for Fundamentals of Software Testing.
+### [Zuuke](https://zuuke.shop) · TypeScript, Next.js, Supabase
 
-I co-founded [Zuuke](https://zuuke.shop), a PC builder that recommends compatible parts for a budget. I used TypeScript, Next.js and Supabase to build the backend for accounts and saved builds. I also integrated Stripe subscriptions and compatibility checks for AI recommendations.
+I co-founded Zuuke to help people choose compatible PC parts within their budget. I built the backend for accounts and saved builds. I also integrated Stripe subscriptions and added compatibility checks to AI recommendations.
 
-## What happens when the timing changes?
+[Try the PC builder](https://zuuke.shop) · [View the code](https://github.com/Zuuke-AI/Zuuke-AI)
 
 ### [OrderRift](https://github.com/Spartan2516/OrderRift) · Python
 
