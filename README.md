@@ -50,6 +50,16 @@ In a [benchmark of 30 rounds](https://github.com/Spartan2516/SeatLatch#results),
 
 [How it works](https://github.com/Spartan2516/SeatLatch/blob/main/docs/DESIGN.md) · [Benchmark report](https://github.com/Spartan2516/SeatLatch/blob/main/docs/images/report.png) · [Linux, Windows and Docker tests](https://github.com/Spartan2516/SeatLatch/actions/workflows/ci.yml)
 
+## Accessible apps
+
+### [Tivorla](https://github.com/Spartan2516/tivorla)
+
+Which button makes the TV work? I built a free web app that turns a photo of an everyday device into step-by-step instructions, with the right button lit up at each step. It works offline, needs no account and never uploads photos. Optional text recognition runs on the device in a Web Worker and suggests button names for people to check.
+
+Browser tests cover offline use, keyboard control, accessibility rules and the rule that no request leaves the site.
+
+[Open the app](https://spartan2516.github.io/tivorla/) · [How it works](https://github.com/Spartan2516/tivorla/blob/main/docs/ARCHITECTURE.md) · [Text recognition results](https://github.com/Spartan2516/tivorla/blob/main/docs/OCR_RESULTS.md)
+
 ## Other projects
 
 | Project | What I built | Stack |
