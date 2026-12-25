@@ -1,36 +1,55 @@
-# Yash Patel
+<p align="center">
+  <img src="./assets/miami.svg" width="100%" alt="A pixel art sunset over the Miami skyline and Biscayne Bay">
+</p>
 
-[Portfolio](https://www.yashpatel.me/) · [LinkedIn](https://linkedin.com/in/yashpatel2006) · [Resume (PDF)](https://www.yashpatel.me/uploads/Yash_Patel_Resume.pdf)
+<h1 align="center">Hi 👋 I’m Yash Patel</h1>
+<p align="center"><strong>Computer Science at Florida International University · Miami, FL</strong></p>
 
-## Selected projects
+<p align="center">
+  <a href="https://www.yashpatel.me/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/yashpatel2006"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.yashpatel.me/uploads/Yash_Patel_Resume.pdf"><strong>Resume</strong></a>
+</p>
 
-### [Zuuke](https://zuuke.shop) · TypeScript, Next.js, Supabase
+### About me
 
-I co-founded Zuuke to help people choose compatible PC parts within their budget. I built the backend for accounts and saved builds. I also integrated Stripe subscriptions and added compatibility checks to AI recommendations.
+- ☀️ Where should I put my desk to avoid afternoon glare? I built [Heliovyn](https://spartan2516.github.io/heliovyn/) to find out.
+- 🖥️ I build PCs. I co-founded [Zuuke](https://zuuke.shop) to help people pick parts that fit together and stay within budget.
+- 🔍 I like finding bugs that depend on timing. [OrderRift](https://github.com/Spartan2516/OrderRift) tests what happens when an AI agent runs the same steps in a different order.
 
-[Try the PC builder](https://zuuke.shop) · [View the code](https://github.com/Zuuke-AI/Zuuke-AI)
+### Languages
 
-### [OrderRift](https://github.com/Spartan2516/OrderRift) · Python
+[![Python](https://img.shields.io/badge/Python-13172b?style=flat&logo=python&logoColor=ffcf59)](https://github.com/Spartan2516/OrderRift)
+[![TypeScript](https://img.shields.io/badge/TypeScript-13172b?style=flat&logo=typescript&logoColor=55adff)](https://github.com/Spartan2516/tivorla)
+[![Java](https://img.shields.io/badge/Java-13172b?style=flat&logo=openjdk&logoColor=ff956b)](https://github.com/Spartan2516/SeatLatch)
+[![JavaScript](https://img.shields.io/badge/JavaScript-13172b?style=flat&logo=javascript&logoColor=f7df1e)](https://github.com/Spartan2516/yashpatel-portfolio)
+[![SQL](https://img.shields.io/badge/SQL-13172b?style=flat&logo=postgresql&logoColor=93caff)](https://github.com/Spartan2516/Temvian)
 
-I built a simulator that tests AI agents by changing the order of their tool calls. In one example, **3 of 6** valid sequences emailed a stale invoice. Requiring the update to finish before sending left three valid sequences. All sent the correct amount.
+### Technologies
 
-[Watch the demo](https://github.com/Spartan2516/OrderRift/blob/main/docs/images/demo.gif) · [See the benchmark results](https://github.com/Spartan2516/OrderRift/blob/main/benchmarks/RESULTS.md)
+[![React](https://img.shields.io/badge/React-13172b?style=flat&logo=react&logoColor=61dafb)](https://github.com/Spartan2516/heliovyn)
+[![Next.js](https://img.shields.io/badge/Next.js-13172b?style=flat&logo=nextdotjs&logoColor=ffffff)](https://github.com/Zuuke-AI/Zuuke-AI)
+[![FastAPI](https://img.shields.io/badge/FastAPI-13172b?style=flat&logo=fastapi&logoColor=58e1c7)](https://github.com/Spartan2516/quarrycode)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-13172b?style=flat&logo=springboot&logoColor=8ddd64)](https://github.com/Spartan2516/SeatLatch)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-13172b?style=flat&logo=postgresql&logoColor=80b6ff)](https://github.com/Spartan2516/SeatLatch)
+[![DuckDB](https://img.shields.io/badge/DuckDB-13172b?style=flat&logo=duckdb&logoColor=fff000)](https://github.com/Spartan2516/Temvian)
+[![Supabase](https://img.shields.io/badge/Supabase-13172b?style=flat&logo=supabase&logoColor=3ecf8e)](https://github.com/Zuuke-AI/Zuuke-AI)
+[![Docker](https://img.shields.io/badge/Docker-13172b?style=flat&logo=docker&logoColor=43acff)](https://github.com/Spartan2516/SeatLatch)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-13172b?style=flat&logo=githubactions&logoColor=b1a7ff)](https://github.com/Spartan2516/SrcFold)
 
-### [SeatLatch](https://github.com/Spartan2516/SeatLatch) · Java, Spring Boot, PostgreSQL
+### Projects you can try
 
-In a test across two servers, 100 students competed for the last seat in a class. With row locking and retry protection, my API double-booked the seat in **0 of 30 rounds**, down from **29 of 30**. Median latency rose from 7.9 to 19.2 ms.
+| Project | What to try |
+| --- | --- |
+| [Heliovyn](https://github.com/Spartan2516/heliovyn) | [Watch sunlight move across a room](https://spartan2516.github.io/heliovyn/) and compare desk positions across seasons. |
+| [SeatLatch](https://github.com/Spartan2516/SeatLatch) | [Replay 100 students competing for one seat](https://spartan2516.github.io/SeatLatch/) across two servers. |
+| [Temvian](https://github.com/Spartan2516/Temvian) | [Inspect a shipment model](https://spartan2516.github.io/Temvian/demo/) that accidentally learned from future events. |
+| [Tivorla](https://github.com/Spartan2516/tivorla) | [Turn a device photo into a guide](https://spartan2516.github.io/tivorla/) that highlights each button as you go. |
+| [QuarryCode](https://github.com/Spartan2516/quarrycode) | [Explore the code search pipeline](https://github.com/Spartan2516/quarrycode/blob/main/backend/app/services/retrieval.py) behind answers with line citations. |
 
-[Replay the race](https://spartan2516.github.io/SeatLatch/) · [Read the design notes](https://github.com/Spartan2516/SeatLatch/blob/main/docs/DESIGN.md)
+### Benchmarks
 
-### [Temvian](https://github.com/Spartan2516/Temvian) · Python, DuckDB, SQL
-
-Temvian finds training data that gives a model a peek into the future. In a demo with 12,000 synthetic shipments, a delay model scored **0.92 ROC AUC** offline. With only the information available at prediction time, it scored **0.67**.
-
-[Explore the audit report](https://spartan2516.github.io/Temvian/demo/) · [Compare the models](https://github.com/Spartan2516/Temvian#what-it-costs-a-model)
-
-## More projects
-
-- **[Heliovyn](https://github.com/Spartan2516/heliovyn)** shows where direct sunlight falls in a room through the day and year, then finds the best place for a desk or plant. Its sun positions stay within 0.01° of a reference algorithm at 1,200 test points. [Try it with an example room](https://spartan2516.github.io/heliovyn/).
-- **[SrcFold](https://github.com/Spartan2516/SrcFold)** ranks files for coding assistants using BM25 and imports. Across [40 commits in eight repositories](https://github.com/Spartan2516/SrcFold/blob/main/benchmarks/HELDOUT.md), its top five results covered 59% of changed files on average, up from 44.7% for keyword counting.
-- **[Tivorla](https://github.com/Spartan2516/tivorla)** turns a photo of a remote or appliance into an offline guide that highlights one button at a time. [Try an example](https://spartan2516.github.io/tivorla/).
-- **[QuarryCode](https://github.com/Spartan2516/quarrycode)** answers questions about GitHub repositories with citations to specific lines of code. [See how retrieval works](https://github.com/Spartan2516/quarrycode/blob/main/backend/app/services/retrieval.py).
+<p align="center">
+  <a href="https://github.com/Spartan2516/SeatLatch#results"><img width="388" src="./assets/seat.svg" alt="SeatLatch double-booked in 0 of 30 rounds with locking versus 29 of 30 without locking."></a>
+  <a href="https://github.com/Spartan2516/SrcFold/blob/main/benchmarks/HELDOUT.md"><img width="388" src="./assets/search.svg" alt="SrcFold averaged 59% recall at five versus 44.7% for keyword counting across 40 commits."></a>
+</p>
